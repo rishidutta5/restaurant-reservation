@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Feast Restaurant - Table Reservation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🍷 Royal Feast Restaurant</h1>
+    <p>Experience Fine Dining & Exceptional Service</p>
+  </header>
+
+  <section id="welcome">
+    <h2>Welcome to Royal Feast</h2>
+    <p>Reserve your table now and enjoy our exquisite multi-cuisine menu, crafted with love and the finest ingredients.</p>
+  </section>
+
+  <section id="reservation-section">
+    <h2>Reserve Your Table</h2>
+    <form id="reservationForm">
+      <input type="text" id="name" placeholder="Full Name" required />
+      <input type="text" id="phone" placeholder="Phone Number" required />
+      <input type="date" id="date" required />
+      <input type="time" id="time" required />
+      <input type="number" id="people" placeholder="No. of People" min="1" required />
+      <button type="submit">Reserve Table</button>
+    </form>
+  </section>
+
+  <section id="reservations-list">
+    <h2>All Reservations</h2>
+    <table id="reservationsTable">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Phone</th>
+          <th>Date</th>
+          <th>Time</th>
+          <th>People</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p>📍 123 Food Street, Guwahati | ☎ +91 98765 43210 | ⏰ Open 11 AM - 11 PM</p>
+    <p>© 2025 Royal Feast Restaurant. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
